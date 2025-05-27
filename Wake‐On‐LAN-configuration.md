@@ -23,9 +23,8 @@ While I’m working on automating this feature, manual setup is currently requir
 	2.	Select your active network (Wi-Fi or Ethernet).
 	3.	Your IP Address will be listed on the right.
 
-⸻
 
-##🖥️ Finding Your MAC Address (Host running Ollama)
+## 🖥️ Finding Your MAC Address (Host running Ollama)
 
 ### On macOS
 	1.	Go to System Settings → Network.
