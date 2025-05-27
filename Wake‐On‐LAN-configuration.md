@@ -4,11 +4,11 @@ While I’m working on automating this feature, manual setup is currently requir
 
 ## ✅ What You’ll Need
 - Local IP address of the client (The device running the LLM Chat app — e.g., your phone or tablet) 
--- Example: 192.168.1.42
+  - Example: 192.168.1.42
 - MAC address of the host machine (The server running Ollama) 
--- Example: 00:1A:2B:3C:4D:5E
+  - Example: 00:1A:2B:3C:4D:5E
 - Broadcast address for your network 
--- Usually your subnet’s highest address — e.g., 192.168.1.255 for 192.168.1.0/24
+  - Usually your subnet’s highest address — e.g., 192.168.1.255 for 192.168.1.0/24
 
 ## 📲 Finding Your Local IP Address
 
