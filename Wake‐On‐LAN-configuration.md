@@ -37,7 +37,7 @@ Or, use Terminal: `ifconfig | grep ether`
 
 Open a terminal and run: `ip link show`
 
-Look for ether next to your active interface (e.g., eth0, wlan0).
+Look for "ether" next to your active interface (e.g., eth0, wlan0).
 
 ### On Windows
 	1.	Press Win + R, type cmd, and press Enter.
