@@ -8,6 +8,7 @@ While I’m working on automating this feature, manual setup is currently requir
   - [Autostarting Ollama](Autostarting-Ollama)
 - Local IP address of the client (The device running the LLM Chat app — e.g., your phone or tablet) 
   - Example: 192.168.1.42
+  - Referred to as bind address, defaults to 0.0.0.0 if unspecified and sometimes works.
 - MAC address of the host machine (The server running Ollama) 
   - Example: 00:1A:2B:3C:4D:5E
 - Broadcast address for your network 
