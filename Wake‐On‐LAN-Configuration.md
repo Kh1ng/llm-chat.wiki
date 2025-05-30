@@ -4,8 +4,8 @@ While I’m working on automating this feature, manual setup is currently requir
 
 ## ✅ What You’ll Need
 - Machine with wake on LAN enabled and LLM set to autostart.
-  -[How to enable wake on LAN](enable-your-device)
-  -[Autostarting Ollama](Autostarting Ollama)
+  - [How to enable wake on LAN](enable-your-device)
+  - [Autostarting Ollama](Autostarting Ollama)
 - Local IP address of the client (The device running the LLM Chat app — e.g., your phone or tablet) 
   - Example: 192.168.1.42
 - MAC address of the host machine (The server running Ollama) 
