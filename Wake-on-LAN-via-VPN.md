@@ -1,0 +1,1 @@
+Based on my research, the only way this would be possible is to have another device on the server broadcast a magic packet. I want to do this with my set up and will probably come up with a simple solution at some point.
